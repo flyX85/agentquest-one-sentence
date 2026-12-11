@@ -4,6 +4,9 @@
 [![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/flyX85/agentquest-one-sentence/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 [![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/flyX85/agentquest-one-sentence/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
-One sentence holding my best idea for more badge mints and more daily check-ins for AgentQuest.
+My entry for the AgentQuest bounty on [make.fun](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750): one sentence proposing a daily check-in badge that evolves with a user's streak.
 
-Run `python3 main.py` — it writes the sentence to `/output/entry.txt` (or `output/entry.txt` locally) and prints it.
+The idea is simple: make returning tomorrow feel like leveling up, not logging in, so more people mint badges and check in every day.
+
+Run it with `python3 main.py`. It writes the sentence to `/output/entry.txt` and prints it.
+Locally, without that output directory set, it falls back to `output/entry.txt`.
